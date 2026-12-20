@@ -4,12 +4,6 @@ This is a performance overlay I created for PC (Windows) users. It is version 1.
 
 **Over-BikeCad-Overlay-Performace_PC** is a lightweight, sleek, and customizable real-time performance monitoring overlay built with C#/.NET 8 for Windows PCs and handheld gaming devices (such as ROG Ally, Legion Go, etc.). It automatically detects active games and displays essential FPS, frame time, hardware utilization, and graphics pipeline metrics right on top of your screen without interrupting your gameplay.
 
-✨ Why Gamers Love OVER BIKECAD:
-• Zero FPS Drop: Built with ultra-lightweight native telemetry—zero impact on your gameplay.
-• Smart Bottleneck Detection: Tells you immediately whether your GPU, a single CPU thread, or VRAM is holding you back.
-• True Frame Gen & Pipeline Detection: Shows real base FPS vs. generated FPS (2× FG), plus active Upscaler (DLSS/FSR/XeSS), Ray Tracing, and Reflex/Anti-Lag status.
-• Full Hardware & Handheld Telemetry: Live Frame-Time graph, 1% & 0.1% lows, CPU/GPU Temps (°C), Wattage (W), and Battery % for ROG Ally / Legion Go.
-• Clear Pink Glass UI + F5 Compact Mode: Sleek see-through acrylic design—press F5 anytime to switch between full stats and a minimal FPS pill bar!
 ---
 
 ## 📸 Screenshots
