@@ -8,11 +8,20 @@ This is a performance overlay I created for PC (Windows) users. It is version 1.
 
 ## 📸 Screenshots
 
-| Performance Overlay UI | System Tray Controls |
-| :---: | :---: |
-| ![Overlay Screenshot](assets/overlay_preview.png.jpg) | ![System Tray Screenshot](assets/tray_menu.png.jpg)|
+### ✨ v1.0.1 (Clear Pink Glass UI & Compact Mode)
+
+| Full Telemetry Overlay | Compact Pill Mode (`F5`) | System Tray Controls |
+| :---: | :---: | :---: |
+| ![Overlay v1.0.1](assets/overlay_v101.png.jpeg) | ![Compact Mode v1.0.1](assets/compact_v101.png.jpeg) | ![System Tray v1.0.1](assets/tray_v101.png.jpeg) |
 
 ---
+
+### 📦 v1.0.0 (Initial Release)
+
+| Performance Overlay UI | System Tray Controls |
+| :---: | :---: |
+| ![Overlay v1.0.0](assets/overlay_preview.png) | ![System Tray v1.0.0](assets/tray_menu.png) |
+
 
 ## ✨ Key Features
 
