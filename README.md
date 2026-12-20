@@ -62,23 +62,6 @@ No Python installation is required! You can run the standalone Windows executabl
 
 ---
 
-## 🛠️ Running from Source (For Developers)
-
-If you want to inspect, modify, or build the Python source code yourself:
-
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/BikePuuGyie/Over-BikeCad-Overlay-Performace_PC.git
-
-   cd Over-BikeCad
-   ```
-2. Install the required dependencies and run the main script as an Administrator:
-   ```bash
-   python main.py
-   ```
-
----
-
 ## 🤝 Contributing & Feedback
 
 Contributions, bug reports, and feature requests are welcome! Feel free to open an **Issue** or submit a **Pull Request** if you have ideas to make **Over BikeCad** even better.
