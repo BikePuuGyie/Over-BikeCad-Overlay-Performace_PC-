@@ -12,7 +12,7 @@ This is a performance overlay I created for PC (Windows) users. It is version 1.
 
 | Full Telemetry Overlay | Compact Pill Mode (`F5`) | System Tray Controls |
 | :---: | :---: | :---: |
-| ![Overlay v1.0.1](assets/overlay_v101.png) | ![Compact Mode v1.0.1](assets/compact_v101.png) | ![System Tray v1.0.1](assets/tray_v101.png) |
+| ![Overlay v1.0.1](assets/overlay_v101.png.JPG) | ![Compact Mode v1.0.1](assets/compact_v101.png.JPG) | ![System Tray v1.0.1](assets/tray_v101.png.JPG) |
 
 ---
 
@@ -20,7 +20,7 @@ This is a performance overlay I created for PC (Windows) users. It is version 1.
 
 | Performance Overlay UI | System Tray Controls |
 | :---: | :---: |
-| ![Overlay v1.0.0](assets/overlay_preview.png) | ![System Tray v1.0.0](assets/tray_menu.png) |
+| ![Overlay v1.0.0](assets/overlay_preview.png.jpg) | ![System Tray v1.0.0](assets/tray_menu.png.jpg) |
 
 
 ## ✨ Key Features
