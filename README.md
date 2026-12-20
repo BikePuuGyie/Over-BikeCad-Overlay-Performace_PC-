@@ -1,8 +1,8 @@
-# Over-BikeCad-Overlay-Performace_PC-
+# Over-BikeCad-Overlay-Performace_PC
 This is a performance overlay I created for PC (Windows) users. It is version 1.0.0, the initial release. Named "Over BikeCad," it is designed to be convenient and easy to use.
-# 📊 Over BikeCad — Real-Time Gaming Performance Overlay
+# 📊 Over-BikeCad-Overlay-Performace_PC — Real-Time Gaming Performance Overlay
 
-**Over BikeCad** is a lightweight, sleek, and customizable real-time performance monitoring overlay built with Python for Windows PCs and handheld gaming devices (such as ROG Ally, Legion Go, etc.). It automatically detects active games and displays essential FPS, frame time, hardware utilization, and graphics pipeline metrics right on top of your screen without interrupting your gameplay.
+**Over-BikeCad-Overlay-Performace_PC** is a lightweight, sleek, and customizable real-time performance monitoring overlay built with Python for Windows PCs and handheld gaming devices (such as ROG Ally, Legion Go, etc.). It automatically detects active games and displays essential FPS, frame time, hardware utilization, and graphics pipeline metrics right on top of your screen without interrupting your gameplay.
 
 ---
 
@@ -53,7 +53,7 @@ Control the overlay seamlessly while in-game using global keyboard shortcuts or 
 
 No Python installation is required! You can run the standalone Windows executable directly:
 
-1. **Download:** Go to the [**Releases**](https://github.com/BikePuuGyie/Over-BikeCad/releases page and download the latest `.exe` file.
+1. **Download:** Go to the **Releases**https://github.com/BikePuuGyie/Over-BikeCad-Overlay-Performace_PC/releases page and download the latest `.exe` file.
 2. **Bypass Windows SmartScreen (First Launch):**
    * Because this is an independent open-source tool without a paid Microsoft certificate, Windows Defender SmartScreen may show a *"Windows protected your PC"* pop-up.
    * Click **`More info`**, then click **`Run anyway`** to proceed.
@@ -70,7 +70,7 @@ If you want to inspect, modify, or build the Python source code yourself:
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/BikePuuGyie/Over-BikeCad.git
+   git clone https://github.com/BikePuuGyie/Over-BikeCad-Overlay-Performace_PC.git
 
    cd Over-BikeCad
    ```
