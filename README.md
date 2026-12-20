@@ -22,6 +22,15 @@ This is a performance overlay I created for PC (Windows) users. It is version 1.
 | :---: | :---: |
 | ![Overlay v1.0.0](assets/overlay_preview.png.jpg) | ![System Tray v1.0.0](assets/tray_menu.png.jpg) |
 
+## ✨ Why Gamers Love OVER BIKECAD
+
+> **The Smartest Real-Time Gaming Overlay for Windows PC & Handhelds!** 🚀🔥💻
+
+* **Zero FPS Drop:** 🚀 Built with ultra-lightweight native telemetry—zero impact on your gameplay.
+* **Smart Bottleneck Detection:** 📊 Tells you immediately whether your GPU, a single CPU thread, or VRAM is holding you back.
+* **True Frame Gen & Pipeline Detection:** 📈 Shows real base FPS vs. generated FPS (`2× FG`), plus active Upscaler (DLSS/FSR/XeSS), Ray Tracing, and Reflex/Anti-Lag status.
+* **Full Hardware & Handheld Telemetry:** ⚙️ Live Frame-Time graph, `1%` & `0.1%` lows, CPU/GPU Temps (`°C`), Wattage (`W`), and Battery `%` for ROG Ally / Legion Go.
+* **Clear Pink Glass UI + `F5` Compact Mode:** 💎 Sleek see-through acrylic design—press `F5` anytime to switch between full stats and a minimal FPS pill bar!
 
 ## ✨ Key Features
 
