@@ -28,6 +28,7 @@ This is a performance overlay I created for PC (Windows) users. It is version 1.
 * **🎮 Graphics Pipeline Detection:**
   * Automatically detects active **Upscaler** (FSR/DLSS/XeSS), **Frame Generation**, **Ray Tracing**, **Neural Rendering**, and **Low Latency** modes.
 * **🖱️ Unobtrusive & Customizable UI:**
+  * CPU/GPU Temp (°C), Wattage (W), and Battery %.
   * Semi-transparent, modern dark-glass aesthetic.
   * System tray integration for quick access to visibility, sizing, positioning, and drag-lock toggles.
 
@@ -40,11 +41,11 @@ Control the overlay seamlessly while in-game using global keyboard shortcuts or 
 | Action | Shortcut | System Tray Option |
 | :--- | :--- | :--- |
 | **Show / Hide Overlay** | `Ctrl + Shift + F10` | `Show / hide` |
-| **Cycle Overlay Size** | `Ctrl + Shift + F11` (or `F11`) | `Size` |
+| **Cycle Overlay Size** | `Ctrl + Shift + F11` (or `F11`) | `1x / 2x` |
 | **Change Screen Position** | `Ctrl + Shift + F12` | `Position` |
 | **Move / Drag Overlay** | `F12` | `Unlock to drag` |
 | **Close Application** | — | `Exit` |
-
+| **Toggle Compact / Full Mode** | F5 | Compact Mode (FPS + FG) |
 ---
 
 ## 🚀 Installation & How to Use
