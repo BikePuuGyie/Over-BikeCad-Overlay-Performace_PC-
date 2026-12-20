@@ -21,7 +21,7 @@ Stop guessing why your FPS drops or stutters. **OVER BIKECAD** analyzes real-tim
 | ⚠️ Single-Thread CPU Bottleneck Detection | ⚡ Shader & Asset Stutter Diagnostics |
 | :---: | :---: |
 
-<img src="./assets/cpu-bottleneck.JPG" alt="CPU Bottleneck Detection" width="380"/> | <img src="./assets/stutter.JPG" alt="Stutter Detection" width="380"/>
+<img src="./assets/cpu-bottleneck.JPG" alt="CPU Bottleneck Detection" width="380"/><img src="./assets/stutter.JPG" alt="Stutter Detection" width="380"/>
 
 **Detects hidden CPU limits** even when overall CPU usage looks low (`23%` total, but **Max thread hits 92%**), advising you to lower crowd, traffic, or physics settings.
 
