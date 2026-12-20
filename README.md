@@ -8,11 +8,9 @@ This is a performance overlay I created for PC (Windows) users. It is version 1.
 
 ## 📸 Screenshots
 
-> *Tip: Upload your PC screenshots to your repository inside an `assets/` folder and name them `overlay_preview.png` and `tray_menu.png`.*
-
 | Performance Overlay UI | System Tray Controls |
 | :---: | :---: |
-| ![Overlay Screenshot](assets/overlay_preview.png) | ![System Tray Screenshot](assets/tray_menu.png) |
+| ![Overlay Screenshot](assets/overlay_preview.png.jpg) | ![System Tray Screenshot](assets/tray_menu.png.jpg)|
 
 ---
 
