@@ -14,6 +14,20 @@ This is a performance overlay I created for PC (Windows) users. It is version 1.
 | :---: | :---: | :---: |
 | ![Overlay v1.0.1](assets/overlay_v101.png.JPG)|![Compact Mode v1.0.1](https://github.com/BikePuuGyie/Over-BikeCad-Overlay-Performace_PC-/blob/main/assets/%20compact_v101.png.JPG)| ![System Tray v1.0.1](assets/tray_v101.png.JPG) |
 
+## 🔍 Smart Bottleneck & Stutter Diagnostics
+
+Stop guessing why your FPS drops or stutters. **OVER BIKECAD** analyzes real-time CPU thread saturation, GPU load, and frame-time spikes to tell you **exactly what is limiting your performance**—and how to fix it.
+
+| ⚠️ Single-Thread CPU Bottleneck Detection | ⚡ Shader & Asset Stutter Diagnostics |
+| :---: | :---: |
+| <img src="./assets/cpu-bottleneck.JPG" alt="CPU Bottleneck Detection" width="380"/> | <img src="./assets/stutter-detection.JPG" alt="Stutter Detection" width="380"/> |
+| **Detects hidden CPU limits** even when overall CPU usage looks low (`23%` total, but **Max thread hits 92%**), advising you to lower crowd, traffic, or physics settings. | **Catches micro-stutters** (`722.5 ms` spike) even at a locked `120 FPS`, pinpointing shader compilation or asset streaming issues. |
+
+### ✨ What It Tracks in Real Time:
+* **True Bottleneck Analysis:** Separates GPU limits, multi-core usage, and single-thread bottlenecks (`Max thread`).
+* **Frame-Time Consistency:** Live frame-time graph with `1% low`, `0.1% low`, and `Longest (1m)` spike tracking.
+* **Memory & Pipeline Breakdown:** Splits **Game VRAM** vs. **System/Other VRAM**, plus active upscalers, frame generation, and power draw (`W`).
+
 ---
 
 ### 📦 v1.0.0 (Initial Release)
