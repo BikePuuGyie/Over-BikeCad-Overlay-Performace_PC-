@@ -49,7 +49,7 @@ Control the overlay seamlessly while in-game using global keyboard shortcuts or 
 
 ## 🚀 Installation & How to Use
 
-No Python installation is required! You can run the standalone Windows executable directly:
+You can run the Setup.exe Windows executable directly:
 
 1. **Download:** Go to the [**Releases**](../../releases) page and download the latest `.exe` file.
 2. **Bypass Windows SmartScreen (First Launch):**
