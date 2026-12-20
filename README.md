@@ -18,14 +18,19 @@ This is a performance overlay I created for PC (Windows) users. It is version 1.
 
 Stop guessing why your FPS drops or stutters. **OVER BIKECAD** analyzes real-time CPU thread saturation, GPU load, and frame-time spikes to tell you **exactly what is limiting your performance**—and how to fix it.
 
-| ⚠️ Single-Thread CPU Bottleneck Detection | ⚡ Shader & Asset Stutter Diagnostics |
-| :---: | :---: |
+### ⚠️ Single-Thread CPU Bottleneck Detection
+<img src="./assets/cpu-bottleneck.JPG" alt="CPU Bottleneck Detection" width="420"/>
 
-<img src="./assets/cpu-bottleneck.JPG" alt="CPU Bottleneck Detection" width="380"/><img src="./assets/stutter.JPG" alt="Stutter Detection" width="380"/>
+* **Detects hidden CPU limits** even when overall CPU usage looks low (`23%` total, but **Max thread hits 92%**), advising you to lower crowd, traffic, or physics settings.
 
-**Detects hidden CPU limits** even when overall CPU usage looks low (`23%` total, but **Max thread hits 92%**), advising you to lower crowd, traffic, or physics settings.
+---
 
-**Catches micro-stutters** (`722.5 ms` spike) even at a locked `120 FPS`, pinpointing shader compilation or asset streaming issues. 
+### ⚡ Shader & Asset Stutter Diagnostics
+<img src="./assets/stutter.JPG" alt="Stutter Detection" width="420"/>
+
+* **Catches micro-stutters** (`722.5 ms` spike) even at a locked `120 FPS`, pinpointing shader compilation or asset streaming issues.
+
+---
 
 ### ✨ What It Tracks in Real Time:
 * **True Bottleneck Analysis:** Separates GPU limits, multi-core usage, and single-thread bottlenecks (`Max thread`).
