@@ -53,7 +53,7 @@ Control the overlay seamlessly while in-game using global keyboard shortcuts or 
 
 No Python installation is required! You can run the standalone Windows executable directly:
 
-1. **Download:** Go to the **Releases**https://github.com/BikePuuGyie/Over-BikeCad-Overlay-Performace_PC/releases page and download the latest `.exe` file.
+1. **Download:** Go to the [**Releases**](https://github.com/BikePuuGyie/Over-BikeCad-Overlay-Performace_PC/releases)page and download the latest `.exe` file.
 2. **Bypass Windows SmartScreen (First Launch):**
    * Because this is an independent open-source tool without a paid Microsoft certificate, Windows Defender SmartScreen may show a *"Windows protected your PC"* pop-up.
    * Click **`More info`**, then click **`Run anyway`** to proceed.
