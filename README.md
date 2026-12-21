@@ -1,8 +1,8 @@
-# Over-BikeCad-Overlay-Performace_PC
-This is a performance overlay I created for PC (Windows) users. It is version 1.0.0, the initial release. Named "Over BikeCad," it is designed to be convenient and easy to use.
-# 📊 Over-BikeCad-Overlay-Performace_PC — Real-Time Gaming Performance Overlay
+# Over-BikeCad-Overlay-Performance_PC_Handhelds
+This is a performance overlay I created for PC (Windows) & Handhelds gaming devices users. It is version 1.0.0, the initial release. Named "Over BikeCad," it is designed to be convenient and easy to use.
+# 📊 Over-BikeCad-Overlay-Performance_PC_Handhelds_Real-Time Gaming Performance Overlay
 
-**Over-BikeCad-Overlay-Performace_PC** is a lightweight, sleek, and customizable real-time performance monitoring overlay built with C#/.NET 8 for Windows PCs and handheld gaming devices (such as ROG Ally, Legion Go, etc.). It automatically detects active games and displays essential FPS, frame time, hardware utilization, and graphics pipeline metrics right on top of your screen without interrupting your gameplay.
+**Over-BikeCad-Overlay-Performance** is a lightweight, sleek, and customizable real-time performance monitoring overlay built with C#/.NET 8 for Windows PCs and handheld gaming devices (such as ROG Ally, Legion Go, etc.). It automatically detects active games and displays essential FPS, frame time, hardware utilization, and graphics pipeline metrics right on top of your screen without interrupting your gameplay.
 
 ---
 
