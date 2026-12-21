@@ -1,3 +1,48 @@
+# 🚀 OVER BIKECAD v1.0.2 — Real-Time PC & Handheld Performance Overlay
+
+> **Lightweight, frosted rose-pink acrylic telemetry overlay** engineered for Windows PCs and Gaming Handhelds (**ROG Ally, Legion Go, Steam Deck on Windows**). Built on native ETW frame tracing and LibreHardwareMonitor with near-zero FPS overhead.
+
+---
+
+## ✨ What's New in v1.0.2
+
+* 📊 **New F6 Hardware Graph Mode:** Live landscape sparkline graphs for **CPU, GPU/VRAM, RAM, PSU Total Power, and Storage (NVMe/SSD/HDD)** with color-coded health thresholds (**Green / Yellow / Red**).
+* 🧠 **System Health & Maintenance Advisor:** Automatically detects thermal throttling risks, slow HDD asset streaming bottlenecks, single-thread CPU limits, and high memory pressure.
+* 🌸 **Refined Clear Rose-Pink Glass UI:** Enhanced frosted acrylic blur tint with crisp contrast for bright and dark in-game scenes.
+* 🎛️ **Full Tray & Hotkey Control:** Instant switching between **Full Overlay**, **F5 Compact Pill**, and **F6 Hardware Graph** modes.
+
+---
+
+## 🖼️ v1.0.2 Modes Showcase
+
+### 📊 1. Hardware & Landscape Graph Mode (`F6`)
+<img src="./assets/ss_ob1.JPG" alt="OVER BIKECAD v1.0.2 Hardware Graph Mode" width="720"/>
+
+* Tracks **CPU (Cores/Threads, Temp, Wattage)**, **GPU & VRAM**, **RAM Speed & Usage**, **Total System Power (PSU)**, and **Storage Read/Write Speeds** in real time.
+### 🎮 2. Full Telemetry & Graphics Pipeline Overlay
+<img src="./assets/ss_ob2.JPG" alt="OVER BIKECAD v1.0.2 Full Overlay Detail" width="720"/>
+
+* Displays **Live FPS, Frame-Time Graph, 1% / 0.1% Lows**, **CPU/GPU Temps & Wattage**, **Game vs. System VRAM split**, and active **Graphics Pipeline** (**DLSS / FSR / XeSS, Frame Gen, Ray Tracing, Reflex / Anti-Lag 2**).
+
+---
+
+### ⚡ 3. Minimal Compact Pill Mode (`F5`)
+<img src="./assets/ss_ob3.JPG" alt="OVER BIKECAD v1.0.2 Compact Pill Mode" width="720"/>
+
+* Ultra-clean floating **FPS + Frame Generation** indicator for distraction-free gameplay on handhelds and monitors.
+
+---
+
+## ⌨️ Hotkeys & Quick Controls
+
+| Shortcut | Action | Description |
+| :--- | :--- | :--- |
+| **`F5`** | **Compact Mode** | Toggle between Full Overlay and Mini FPS Pill |
+| **`F6`** | **Graph Mode** | Switch to live CPU / GPU / RAM / PSU / Storage Graphs |
+| **`F11`** | **Overlay Scale** | Cycle overlay size (`1x` Normal / `2x` Handheld Large) |
+| **`F12`** | **Position / Drag** | Cycle screen corners or unlock to drag anywhere |
+| **`Ctrl + Shift + F10`** | **Show / Hide** | Instantly toggle overlay visibility in-game |
+
 # Over-BikeCad-Overlay-Performance_PC_Handhelds
 This is a performance overlay I created for PC (Windows) & Handhelds gaming devices users. It is version 1.0.0, the initial release. Named "Over BikeCad," it is designed to be convenient and easy to use.
 # 📊 Over-BikeCad-Overlay-Performance_PC_Handhelds_Real-Time Gaming Performance Overlay
